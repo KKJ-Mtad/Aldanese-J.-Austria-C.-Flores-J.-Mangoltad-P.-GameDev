@@ -1,0 +1,344 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1764245743579438, "dur":34601, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764245743614050, "dur":76, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764245743614175, "dur":460, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764245743614766, "dur":51, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game_Data/level0" }}
+,{ "pid":12345, "tid":0, "ts":1764245743618459, "dur":53, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game_Data/Managed/VehiclePhysics.dll" }}
+,{ "pid":12345, "tid":0, "ts":1764245743614679, "dur":5435, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764245743620115, "dur":1512288, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764245745132404, "dur":387, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764245745132955, "dur":10135, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1764245743614972, "dur":5148, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1764245743620123, "dur":2443, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1764245743634893, "dur":18484, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":1, "ts":1764245743653386, "dur":175, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1764245743653591, "dur":10253, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":1, "ts":1764245743663846, "dur":116, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":1, "ts":1764245743664070, "dur":137, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\mono\\Managed\\UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743664334, "dur":194, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743664529, "dur":184, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743664714, "dur":297, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743665012, "dur":104, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\UnityVersionCompatibility.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743665117, "dur":441, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743665559, "dur":716, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743666277, "dur":183, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743666462, "dur":514, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743666977, "dur":614, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Assets\\Vehicle Physics Pro\\Sdk\\VehiclePhysics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743667594, "dur":217, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\GameDev\\Racing Game 3\\Racing Game\\Library\\PackageCache\\com.unity.visualscripting@1.9.4\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\\Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743667813, "dur":138, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Facades\\System.ValueTuple.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743667953, "dur":190, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Facades\\netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743668144, "dur":353, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Mono.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743668499, "dur":364, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743668864, "dur":228, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Configuration.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743669094, "dur":1251, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743670346, "dur":152, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743670500, "dur":2182, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743672684, "dur":584, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Drawing.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743673269, "dur":163, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743673434, "dur":124, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743673559, "dur":200, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743673760, "dur":182, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743673943, "dur":187, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743674132, "dur":817, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743674951, "dur":383, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743675335, "dur":386, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743675729, "dur":242, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Transactions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743675983, "dur":428, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743676412, "dur":4750, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743681173, "dur":475, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Player1c07613d-inputdata.json" }}
+,{ "pid":12345, "tid":1, "ts":1764245743681707, "dur":121606, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.BuildTools.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743803316, "dur":1003, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743804320, "dur":184713, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.CSharpSupport.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743989035, "dur":1389, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.DotNet.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743990425, "dur":1127, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.NativeProgramSupport.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743991553, "dur":2219, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Stevedore.Program.exe" }}
+,{ "pid":12345, "tid":1, "ts":1764245743993773, "dur":1012, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.TinyProfiler2.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743994786, "dur":87707, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.GNU.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744082495, "dur":41183, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.LLVM.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744123680, "dur":124953, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.VisualStudio.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744248635, "dur":117843, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.Xcode.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744366481, "dur":927, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Tools.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744367409, "dur":728, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.TundraBackend.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744368138, "dur":110, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Bee.VisualStudioSolution.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744368249, "dur":252, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\BeeBuildProgramCommon.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744368502, "dur":513, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\BeeBuildProgramCommon.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744369016, "dur":1246, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\BeeLocalCacheTool.exe" }}
+,{ "pid":12345, "tid":1, "ts":1764245744370263, "dur":94649, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744464914, "dur":746, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\NiceIO.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744465661, "dur":110, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\PlayerBuildProgramLibrary.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744465772, "dur":159, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\PlayerBuildProgramLibrary.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744465932, "dur":296, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\ScriptCompilationBuildProgram.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744466229, "dur":568, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\ScriptCompilationBuildProgram.exe" }}
+,{ "pid":12345, "tid":1, "ts":1764245744466798, "dur":133734, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\SharpYaml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744600534, "dur":40258, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Api.Attributes.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744640794, "dur":88497, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744729293, "dur":86037, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Mdb.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744815332, "dur":38448, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Pdb.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744853782, "dur":54675, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Rocks.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744908460, "dur":136, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Api.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744908597, "dur":145, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Bee.BuildLogic.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744908743, "dur":93, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744908837, "dur":95, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Linker.Api.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245744908936, "dur":102623, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Options.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764245743653383, "dur":1358178, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1764245745011566, "dur":53, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1764245745011691, "dur":117361, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1764245745130601, "dur":135, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1764245745130600, "dur":137, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game_Data/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1764245745130751, "dur":1617, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1764245743615023, "dur":5107, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764245743620132, "dur":552, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764245743620684, "dur":1909, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764245743622618, "dur":16684, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
+,{ "pid":12345, "tid":2, "ts":1764245743622594, "dur":16710, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1764245743640625, "dur":2515, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1764245743643450, "dur":3080, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1764245743646563, "dur":55, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":2, "ts":1764245743646991, "dur":4081, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":2, "ts":1764245743651456, "dur":3085, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1764245743654571, "dur":140256, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764245743654569, "dur":140259, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764245743795097, "dur":6156, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764245743801286, "dur":1331131, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764245743615013, "dur":5112, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764245743620128, "dur":558, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764245743620686, "dur":1903, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764245743622590, "dur":612, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1764245743692144, "dur":3133, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1764245743695401, "dur":3604, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743699046, "dur":4417, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.ValueTuple.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743703629, "dur":3498, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityVersionCompatibility.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743707168, "dur":2762, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743709965, "dur":2490, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743712501, "dur":2846, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743717791, "dur":85, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764245743715392, "dur":2503, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743717944, "dur":2864, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743720850, "dur":2884, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743723802, "dur":2904, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743726743, "dur":2598, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743729377, "dur":2945, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743732394, "dur":2197, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764245743734629, "dur":2079, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets7.assets" }}
+,{ "pid":12345, "tid":3, "ts":1764245743736748, "dur":4918, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets3.assets" }}
+,{ "pid":12345, "tid":3, "ts":1764245743741717, "dur":7637, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1764245743749433, "dur":4738, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/resources.assets" }}
+,{ "pid":12345, "tid":3, "ts":1764245743754236, "dur":3837, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level5.resS" }}
+,{ "pid":12345, "tid":3, "ts":1764245743758118, "dur":3789, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level3" }}
+,{ "pid":12345, "tid":3, "ts":1764245743761948, "dur":4336, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level0.resS" }}
+,{ "pid":12345, "tid":3, "ts":1764245743766305, "dur":1366101, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764245743615062, "dur":5074, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764245743620140, "dur":561, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764245743620701, "dur":1885, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764245743622590, "dur":452, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":4, "ts":1764245743677421, "dur":5621, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":4, "ts":1764245743686799, "dur":61, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764245743683092, "dur":3809, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743686962, "dur":2861, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743689925, "dur":2867, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743692831, "dur":2198, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743695094, "dur":3639, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743701855, "dur":116, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764245743698789, "dur":3200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743702063, "dur":4022, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743706129, "dur":3886, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743710050, "dur":2783, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743712872, "dur":2852, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743715783, "dur":3142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743718960, "dur":2640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743721653, "dur":3195, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743724893, "dur":2719, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743727661, "dur":3114, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743730853, "dur":2820, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743733692, "dur":288398, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityPlayer.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245743733690, "dur":288402, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245744022111, "dur":17074, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764245744039205, "dur":1093207, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764245743615096, "dur":5047, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764245743620146, "dur":557, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764245743620703, "dur":1885, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764245743622631, "dur":17112, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1764245743622589, "dur":17156, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1764245743640591, "dur":2382, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1764245743643010, "dur":16146, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1764245743643008, "dur":16152, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1764245743659219, "dur":2158, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1764245743661402, "dur":97300, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":5, "ts":1764245743661400, "dur":97304, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game.exe" }}
+,{ "pid":12345, "tid":5, "ts":1764245743758758, "dur":3973, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game.exe" }}
+,{ "pid":12345, "tid":5, "ts":1764245743762810, "dur":3087, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level0" }}
+,{ "pid":12345, "tid":5, "ts":1764245743765927, "dur":1366477, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764245743615129, "dur":5020, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764245743620153, "dur":555, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764245743620709, "dur":1869, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764245743622615, "dur":50048, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
+,{ "pid":12345, "tid":6, "ts":1764245743622589, "dur":50077, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":6, "ts":1764245743673000, "dur":2663, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":6, "ts":1764245743675698, "dur":7209, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743675696, "dur":7215, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743682952, "dur":5929, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743688926, "dur":3295, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743692285, "dur":2502, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743694837, "dur":5577, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743700456, "dur":4504, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743705004, "dur":3659, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743708699, "dur":2345, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743711093, "dur":2747, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743713890, "dur":2777, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743716732, "dur":2688, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743719487, "dur":2663, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743722205, "dur":2888, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743725148, "dur":2820, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743728003, "dur":2675, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743730711, "dur":2790, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743733539, "dur":2353, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764245743735938, "dur":58256, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets3.assets.resS" }}
+,{ "pid":12345, "tid":6, "ts":1764245743794216, "dur":1338194, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764245743615166, "dur":4990, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764245743620159, "dur":521, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764245743620680, "dur":1912, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764245743622593, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1764245743659014, "dur":34713, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1764245743693792, "dur":3290, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743697166, "dur":3375, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743700579, "dur":4909, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743705523, "dur":3468, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743709038, "dur":3175, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743712253, "dur":3488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743715785, "dur":3014, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743718880, "dur":2772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743721698, "dur":3142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743724883, "dur":2480, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743727424, "dur":2145, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743729629, "dur":2772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743732454, "dur":2417, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764245743737912, "dur":79, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764245743734911, "dur":3143, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets6.assets" }}
+,{ "pid":12345, "tid":7, "ts":1764245743738126, "dur":8162, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets2.assets.resS" }}
+,{ "pid":12345, "tid":7, "ts":1764245743746402, "dur":5508, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":7, "ts":1764245743756064, "dur":302, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764245743751983, "dur":4393, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level7" }}
+,{ "pid":12345, "tid":7, "ts":1764245743756411, "dur":3492, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level3.resS" }}
+,{ "pid":12345, "tid":7, "ts":1764245743759950, "dur":3312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level2.resS" }}
+,{ "pid":12345, "tid":7, "ts":1764245743763328, "dur":5161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":7, "ts":1764245743768509, "dur":1363906, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764245743615192, "dur":4970, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764245743620165, "dur":523, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764245743620688, "dur":1895, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764245743622617, "dur":16925, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":8, "ts":1764245743622591, "dur":16954, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":8, "ts":1764245743640595, "dur":2477, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":8, "ts":1764245743643105, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":8, "ts":1764245743643197, "dur":3581, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":8, "ts":1764245743646806, "dur":16365, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1764245743646803, "dur":16370, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1764245743663192, "dur":2380, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1764245743665609, "dur":5176, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\mscorlib.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743665606, "dur":5181, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743671086, "dur":4545, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743675661, "dur":3618, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743675659, "dur":3623, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743684643, "dur":180, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764245743679416, "dur":5456, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743684938, "dur":3686, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743688663, "dur":2548, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743691286, "dur":2687, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743694031, "dur":3058, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743697142, "dur":3277, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743700459, "dur":3483, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743703972, "dur":4010, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743708019, "dur":2675, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743713027, "dur":123, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764245743710731, "dur":2437, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743713241, "dur":3396, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743716689, "dur":2568, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743719311, "dur":2464, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743721812, "dur":3315, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743725206, "dur":2487, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743727727, "dur":2620, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743730397, "dur":2810, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743733259, "dur":2209, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764245743735503, "dur":3426, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets5.assets" }}
+,{ "pid":12345, "tid":8, "ts":1764245743738974, "dur":3611, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":8, "ts":1764245743742627, "dur":3898, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":8, "ts":1764245743746571, "dur":5921, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":8, "ts":1764245743752539, "dur":3212, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level6" }}
+,{ "pid":12345, "tid":8, "ts":1764245743755797, "dur":4260, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level5" }}
+,{ "pid":12345, "tid":8, "ts":1764245743760094, "dur":3200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level2" }}
+,{ "pid":12345, "tid":8, "ts":1764245743763350, "dur":4566, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":8, "ts":1764245743767944, "dur":1364457, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764245743615224, "dur":4945, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764245743620173, "dur":426, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764245743620600, "dur":1980, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764245743622589, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":9, "ts":1764245743667713, "dur":32313, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":9, "ts":1764245743700085, "dur":3696, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/VehiclePhysics.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743703831, "dur":5024, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743708993, "dur":2514, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743711550, "dur":2677, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743714266, "dur":3807, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743718140, "dur":2871, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743721048, "dur":2828, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743723912, "dur":2789, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743726741, "dur":2718, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743729489, "dur":3641, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743733204, "dur":2348, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764245743735592, "dur":3887, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets4.assets" }}
+,{ "pid":12345, "tid":9, "ts":1764245743739518, "dur":6446, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":9, "ts":1764245743751874, "dur":119, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764245743746115, "dur":5934, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":9, "ts":1764245743752107, "dur":4079, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level6.resS" }}
+,{ "pid":12345, "tid":9, "ts":1764245743756336, "dur":3900, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level4" }}
+,{ "pid":12345, "tid":9, "ts":1764245743760274, "dur":3374, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level1.resS" }}
+,{ "pid":12345, "tid":9, "ts":1764245743763683, "dur":4268, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":9, "ts":1764245743767978, "dur":1364431, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764245743615253, "dur":4923, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764245743620179, "dur":354, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764245743620534, "dur":2047, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764245743646688, "dur":3912, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":10, "ts":1764245743650630, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":10, "ts":1764245743650714, "dur":3754, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":10, "ts":1764245743654499, "dur":154510, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":10, "ts":1764245743654496, "dur":154515, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":10, "ts":1764245743809089, "dur":2553, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":10, "ts":1764245743811675, "dur":1320749, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764245743615288, "dur":4894, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764245743620183, "dur":2392, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764245743622635, "dur":197125, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":11, "ts":1764245743622590, "dur":197173, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":11, "ts":1764245743819785, "dur":2767, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":11, "ts":1764245743822571, "dur":1309849, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764245743615314, "dur":4875, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764245743620190, "dur":2384, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764245743624773, "dur":9954, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":12, "ts":1764245743635146, "dur":4993, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/app.info" }}
+,{ "pid":12345, "tid":12, "ts":1764245743640142, "dur":98, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":12, "ts":1764245743640624, "dur":2612, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":12, "ts":1764245743643262, "dur":17877, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"F:\\Unity\\Editor\\2022.3.62f3\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
+,{ "pid":12345, "tid":12, "ts":1764245743643260, "dur":17882, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1764245743661172, "dur":1999, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1764245743663198, "dur":55, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles F:/GameDev/Racing Game_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":12, "ts":1764245743663598, "dur":32234, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":12, "ts":1764245743695884, "dur":3243, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743699169, "dur":4623, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743703834, "dur":5808, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743709680, "dur":2716, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743712454, "dur":3057, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743715557, "dur":3521, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743719117, "dur":2745, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743721905, "dur":3209, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743725193, "dur":2625, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743727864, "dur":2996, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743730907, "dur":2653, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743733625, "dur":2223, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764245743739830, "dur":72, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764245743735889, "dur":4047, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets3.resource" }}
+,{ "pid":12345, "tid":12, "ts":1764245743740007, "dur":4153, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":12, "ts":1764245743744214, "dur":7342, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":12, "ts":1764245743751620, "dur":4362, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level7.resS" }}
+,{ "pid":12345, "tid":12, "ts":1764245743756053, "dur":61, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764245743756117, "dur":4489, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level4.resS" }}
+,{ "pid":12345, "tid":12, "ts":1764245743760635, "dur":3083, "ph":"X", "name": "CopyFiles",  "args": { "detail":"F:/GameDev/Racing Game_Data/level1" }}
+,{ "pid":12345, "tid":12, "ts":1764245743763736, "dur":1368672, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764245745154965, "dur":1373, "ph":"X", "name": "ProfilerWriteOutput" }
+,
