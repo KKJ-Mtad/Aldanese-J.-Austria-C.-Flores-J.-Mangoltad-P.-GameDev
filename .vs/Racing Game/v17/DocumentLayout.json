@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HEHEHEHE\\Documents\\UNITY\\RC\\Racing Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|c:\\users\\hehehehe\\documents\\unity\\rc\\racing game\\assets\\script\\menuscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\menuscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\HEHEHEHE\\Documents\\UNITY\\RC\\Racing Game\\assets\\script\\countdowntimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\countdowntimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CountdownTimer.cs",
+              "DocumentMoniker": "C:\\Users\\HEHEHEHE\\Documents\\UNITY\\RC\\Racing Game\\Assets\\Script\\CountdownTimer.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CountdownTimer.cs",
+              "ToolTip": "C:\\Users\\HEHEHEHE\\Documents\\UNITY\\RC\\Racing Game\\Assets\\Script\\CountdownTimer.cs",
+              "RelativeToolTip": "Assets\\Script\\CountdownTimer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:13:36.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuScript.cs",
+              "DocumentMoniker": "C:\\Users\\HEHEHEHE\\Documents\\UNITY\\RC\\Racing Game\\Assets\\Script\\MenuScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MenuScript.cs",
+              "ToolTip": "C:\\Users\\HEHEHEHE\\Documents\\UNITY\\RC\\Racing Game\\Assets\\Script\\MenuScript.cs",
+              "RelativeToolTip": "Assets\\Script\\MenuScript.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA/wBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:05:53.236Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

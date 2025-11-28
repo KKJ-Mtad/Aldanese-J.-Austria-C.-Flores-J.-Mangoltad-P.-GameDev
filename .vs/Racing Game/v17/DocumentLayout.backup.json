@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|c:\\users\\jocel\\documents\\unity\\nosspeedo\\racing game\\assets\\script\\scenescript\\settingscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scenescript\\settingscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\scenescript\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scenescript\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\scenescript\\levelmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scenescript\\levelmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\aicarmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\aicarmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\finishscriptcpu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\finishscriptcpu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\playerreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playerreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\countdowntimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\countdowntimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\carmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\carmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\nos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\nos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\assets\\script\\finishscriptplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465D9B9A-306A-81DB-E487-11CFEBB70CD4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\finishscriptplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SettingScript.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\SceneScript\\SettingScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SceneScript\\SettingScript.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\SceneScript\\SettingScript.cs",
+              "RelativeToolTip": "Assets\\Script\\SceneScript\\SettingScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:55:19.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\SceneScript\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SceneScript\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\SceneScript\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\Script\\SceneScript\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:43:27.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CountdownTimer.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\CountdownTimer.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CountdownTimer.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\CountdownTimer.cs",
+              "RelativeToolTip": "Assets\\Script\\CountdownTimer.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:13:36.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FinishScriptCpu.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\FinishScriptCpu.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\FinishScriptCpu.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\FinishScriptCpu.cs",
+              "RelativeToolTip": "Assets\\Script\\FinishScriptCpu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:01:41.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Nos.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\Nos.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Nos.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\Nos.cs",
+              "RelativeToolTip": "Assets\\Script\\Nos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:59:05.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LevelMenu.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\SceneScript\\LevelMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SceneScript\\LevelMenu.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\SceneScript\\LevelMenu.cs",
+              "RelativeToolTip": "Assets\\Script\\SceneScript\\LevelMenu.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T05:31:07.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AICarMovement.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\AICarMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\AICarMovement.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\AICarMovement.cs",
+              "RelativeToolTip": "Assets\\Script\\AICarMovement.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAowLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:02:41.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerReset.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\PlayerReset.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerReset.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\PlayerReset.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerReset.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T12:11:28.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarMovement.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\CarMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CarMovement.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\CarMovement.cs",
+              "RelativeToolTip": "Assets\\Script\\CarMovement.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAcwPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:28:39.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FinishScriptPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\FinishScriptPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\FinishScriptPlayer.cs",
+              "ToolTip": "C:\\Users\\jocel\\Documents\\Unity\\nosSpeedo\\Racing Game\\Assets\\Script\\FinishScriptPlayer.cs",
+              "RelativeToolTip": "Assets\\Script\\FinishScriptPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:02:47.617Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
